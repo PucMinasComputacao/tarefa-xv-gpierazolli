@@ -1,0 +1,158 @@
+{
+  "livros": [
+    {
+      "id": 1,
+      "titulo": "Dom Casmurro",
+      "autor": "Machado de Assis",
+      "genero": "Romance",
+      "ano": 1899,
+      "paginas": 256,
+      "destaque": true,
+      "descricao": "Um dos maiores clássicos da literatura brasileira.",
+      "conteudo": "A obra acompanha Bentinho e sua relação com Capitu, levantando dúvidas sobre traição e memória.",
+      "imagem": "https://cdl-static.s3-sa-east-1.amazonaws.com/covers/gg/9788582850350/dom-casmurro.jpg",
+      "tags": ["clássico", "romance", "literatura brasileira"]
+    },
+    {
+      "id": 2,
+      "titulo": "1984",
+      "autor": "George Orwell",
+      "genero": "Distopia",
+      "ano": 1949,
+      "paginas": 416,
+      "destaque": true,
+      "descricao": "Distopia sobre vigilância e controle estatal.",
+      "conteudo": "Winston Smith vive em uma sociedade dominada pelo Grande Irmão.",
+      "imagem": "https://m.media-amazon.com/images/I/91g5gcjTxsL._UF1000,1000_QL80_.jpg",
+      "tags": ["distopia", "ficção", "política"]
+    },
+    {
+      "id": 3,
+      "titulo": "A Hora da Estrela",
+      "autor": "Clarice Lispector",
+      "genero": "Romance",
+      "ano": 1977,
+      "paginas": 96,
+      "destaque": false,
+      "descricao": "Narrativa sensível sobre identidade e existência.",
+      "conteudo": "Macabéa é uma jovem nordestina vivendo no Rio de Janeiro.",
+      "imagem": "https://static.cedet.com.br/produtos_imagem_principal_large/35180-525x791.jpg?v=1752678748",
+      "tags": ["clarice", "romance", "brasileiro"]
+    },
+    {
+      "id": 4,
+      "titulo": "Crime e Castigo",
+      "autor": "Fiódor Dostoiévski",
+      "genero": "Drama Psicológico",
+      "ano": 1866,
+      "paginas": 592,
+      "destaque": true,
+      "descricao": "Uma profunda análise da culpa humana.",
+      "conteudo": "Raskólnikov acredita estar acima da moral comum.",
+      "imagem": "https://d1b6q258gtjyuy.cloudfront.net/Custom/Content/Products/34/73/3473_crime-e-castigo-fiodor-dostoievski_l1_638630519156916316.webp",
+      "tags": ["rússia", "psicologia", "clássico"]
+    },
+    {
+      "id": 5,
+      "titulo": "O Retrato de Dorian Gray",
+      "autor": "Oscar Wilde",
+      "genero": "Ficção Gótica",
+      "ano": 1890,
+      "paginas": 288,
+      "destaque": false,
+      "descricao": "Beleza, juventude e corrupção moral.",
+      "conteudo": "Dorian Gray permanece jovem enquanto seu retrato envelhece.",
+      "imagem": "https://m.media-amazon.com/images/I/51REmr5NmnL._AC_UF1000,1000_QL80_.jpg",
+      "tags": ["gótico", "clássico", "inglês"]
+    },
+    {
+      "id": 6,
+      "titulo": "O Cortiço",
+      "autor": "Aluísio Azevedo",
+      "genero": "Naturalismo",
+      "ano": 1890,
+      "paginas": 320,
+      "destaque": false,
+      "descricao": "Retrato da sociedade brasileira do século XIX.",
+      "conteudo": "A vida em um cortiço carioca marcada pela desigualdade.",
+      "imagem": "https://m.media-amazon.com/images/I/81m1emiSp-S._AC_UF1000,1000_QL80_.jpg",
+      "tags": ["naturalismo", "brasil", "clássico"]
+    },
+    {
+      "id": 7,
+      "titulo": "Capitães da Areia",
+      "autor": "Jorge Amado",
+      "genero": "Romance Social",
+      "ano": 1937,
+      "paginas": 288,
+      "destaque": false,
+      "descricao": "A infância abandonada nas ruas de Salvador.",
+      "conteudo": "Grupo de jovens marginalizados tenta sobreviver.",
+      "imagem": "https://m.media-amazon.com/images/I/816CKGW3kXL._AC_UF1000,1000_QL80_.jpg",
+      "tags": ["jorge amado", "social", "brasileiro"]
+    },
+    {
+      "id": 8,
+      "titulo": "Harry Potter e a Pedra Filosofal",
+      "autor": "J. K. Rowling",
+      "genero": "Fantasia",
+      "ano": 1997,
+      "paginas": 264,
+      "destaque": true,
+      "descricao": "O início da jornada do jovem bruxo.",
+      "conteudo": "Harry descobre Hogwarts e o mundo mágico.",
+      "imagem": "https://m.media-amazon.com/images/I/81iqZ2HHD-L.jpg",
+      "tags": ["fantasia", "magia", "aventura"]
+    },
+    {
+      "id": 9,
+      "titulo": "Noites Brancas",
+      "autor": "Fiódor Dostoiévski",
+      "genero": "Romance",
+      "ano": 1848,
+      "paginas": 128,
+      "destaque": false,
+      "descricao": "Uma história melancólica e delicada.",
+      "conteudo": "Um sonhador solitário conhece Nastienka.",
+      "imagem": "https://cdl-static.s3-sa-east-1.amazonaws.com/covers/gg/9788582850749/noites-brancas-traducao-direta-do-russo-por-rubens-figueiredo.jpg",
+      "tags": ["romance", "russo", "clássico"]
+    },
+    {
+      "id": 10,
+      "titulo": "Duna",
+      "autor": "Frank Herbert",
+      "genero": "Ficção Científica",
+      "ano": 1965,
+      "paginas": 680,
+      "destaque": true,
+      "descricao": "Uma das maiores obras da ficção científica.",
+      "conteudo": "Paul Atreides e o planeta Arrakis.",
+      "imagem": "https://m.media-amazon.com/images/I/81zN7udGRUL._AC_UF1000,1000_QL80_.jpg",
+      "tags": ["ficção científica", "espaço", "aventura"]
+    }
+  ],
+
+  "categorias": [
+    { "id": 1, "nome": "Romance" },
+    { "id": 2, "nome": "Fantasia" },
+    { "id": 3, "nome": "Distopia" },
+    { "id": 4, "nome": "Ficção Científica" }
+  ],
+
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Administrador",
+      "login": "admin",
+      "senha": "123",
+      "email": "admin@email.com"
+    },
+    {
+      "id": 2,
+      "nome": "Usuário",
+      "login": "user",
+      "senha": "123",
+      "email": "user@email.com"
+    }
+]
+}
